@@ -1,0 +1,47 @@
+{
+  "upload_id": "d2a39ba0-6b2c-49cd-bb69-4ceadf392d99",
+  "source_file": "d2a39ba0-6b2c-49cd-bb69-4ceadf392d99_Screenshot 2026-06-06 at 7.44.30 PM.png",
+  "extracted_at": "2026-06-06T14:14:42.746062",
+  "records": [
+    {
+      "machine_shop_data": "S: No",
+      "_raw": "S: No | Date | Shift | Emp: | No | Opn Code | Machine No."
+    },
+    {
+      "machine_shop_data": "Work (Irder No:",
+      "_raw": "Work (Irder No: | Qty: Prod: | Time taken (in hrs)"
+    },
+    {
+      "machine_shop_data": "RolybL",
+      "_raw": "RolybL | ET41le | 8S640 | Mc-12 | 60 | 2 | 4 | 0"
+    },
+    {
+      "machine_shop_data": "(eSY",
+      "_raw": "(eSY"
+    },
+    {
+      "machine_shop_data": "Ielybs",
+      "_raw": "Ielybs | B74i2e | 82 460 | Mc-ES"
+    },
+    {
+      "machine_shop_data": "Lbskte",
+      "_raw": "Lbskte | 33 | &"
+    },
+    {
+      "machine_shop_data": "pelylu_",
+      "_raw": "pelylu_ | BT 4122856410 | Mc-A0 | 60 12_00"
+    },
+    {
+      "machine_shop_data": "2-&",
+      "_raw": "2-& | 1S"
+    },
+    {
+      "machine_shop_data": "5",
+      "_raw": "5"
+    },
+    {
+      "machine_shop_data": "10",
+      "_raw": "10"
+    }
+  ]
+}

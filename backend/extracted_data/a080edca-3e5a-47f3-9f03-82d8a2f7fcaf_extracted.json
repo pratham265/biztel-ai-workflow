@@ -1,0 +1,61 @@
+{
+  "upload_id": "a080edca-3e5a-47f3-9f03-82d8a2f7fcaf",
+  "source_file": "a080edca-3e5a-47f3-9f03-82d8a2f7fcaf_Screenshot 2026-06-06 at 3.00.46 PM.png",
+  "extracted_at": "2026-06-06T09:31:00.511502",
+  "records": [
+    {
+      "machine": "S: No",
+      "shop": "Date",
+      "data": "Shift",
+      "_raw": "S: No | Date | Shift | Emp: | No | Opn Code | Machine No."
+    },
+    {
+      "machine": "Work (Irder No:",
+      "shop": "Qty: Prod:",
+      "data": "Time taken (in hrs)",
+      "_raw": "Work (Irder No: | Qty: Prod: | Time taken (in hrs)"
+    },
+    {
+      "machine": "Rolyhl",
+      "shop": "BTy+le",
+      "data": "8SL42",
+      "_raw": "Rolyhl | BTy+le | 8SL42 | Mc_T3 | (eSY | 60 | 2 ( | 4 | 0"
+    },
+    {
+      "machine": "Ietybs",
+      "shop": "B7y12e",
+      "data": "852 4b0",
+      "_raw": "Ietybs | B7y12e | 852 4b0 | Mc-ES | 1bsk1e"
+    },
+    {
+      "machine": "33",
+      "shop": "",
+      "data": "",
+      "_raw": "33"
+    },
+    {
+      "machine": "Pelyly",
+      "shop": "Bz 4122856410",
+      "data": "Mc_kD",
+      "_raw": "Pelyly | Bz 4122856410 | Mc_kD | 60 12_00"
+    },
+    {
+      "machine": "2-&",
+      "shop": "1S",
+      "data": "",
+      "_raw": "2-& | 1S"
+    },
+    {
+      "machine": "6",
+      "shop": "",
+      "data": "",
+      "_raw": "6"
+    },
+    {
+      "machine": "10",
+      "shop": "",
+      "data": "",
+      "_raw": "10"
+    }
+  ]
+}

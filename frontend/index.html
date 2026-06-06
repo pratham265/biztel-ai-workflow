@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Workflow Automation Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>AI Workflow Automation Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>Total Uploads</h2>
+            <p id="uploads">0</p>
+        </div>
+
+        <div class="card">
+            <h2>Total Extractions</h2>
+            <p id="extractions">0</p>
+        </div>
+
+        <div class="card">
+            <h2>Validation Failures</h2>
+            <p id="failures">0</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h2>Upload Image</h2>
+
+    <input type="file" id="fileInput">
+
+    <button onclick="uploadFile()">
+        Extract Records
+    </button>
+
+    <h2>Response</h2>
+
+    <pre id="result"></pre>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
